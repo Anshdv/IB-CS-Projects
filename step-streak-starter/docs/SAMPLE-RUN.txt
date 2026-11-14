@@ -1,0 +1,67 @@
+SAMPLE RUN
+==========
+
+This is exactly what your finished program should print for this input.
+Everything the user typed is shown after the prompt on the same line.
+
+Match this format. The grader runs your program and compares.
+
+
+Daily step goal: 10000
+Enter each day's steps. Type -1 when you are done.
+Day 1: 7200
+    7200  ###
+Day 2: 10400
+   10400  #####
+Day 3: 11000
+   11000  #####
+Day 4: 9800
+    9800  ####
+Day 5: 3000
+    3000  #
+Day 6: 10050
+   10050  #####
+Day 7: 12000
+   12000  ######
+Day 8: 15000
+   15000  #######
+Day 9: 8000
+    8000  ####
+Day 10: -1
+
+Days recorded:  9
+Total steps:    86450
+Average:        9605.6
+Best day:       15000
+Longest streak: 3 days at or above 10000
+Biggest jump:   7050
+
+   1   2   3   4   5   6   7
+   8   9
+
+
+NOTES ON THE FORMAT
+-------------------
+
+  The step count is printed in a field 8 wide, then two spaces, then the bar.
+  One bar block per whole 2000 steps. 7200 steps is three blocks, not four.
+
+  The average prints to one decimal place.
+
+  The day numbers at the end are printed in fields 4 wide, 7 per row.
+
+  If the user types -1 immediately, print "No days were entered." and nothing
+  else. No totals, no average, no calendar.
+
+
+WHERE THE NUMBERS COME FROM
+---------------------------
+
+  Total           7200+10400+11000+9800+3000+10050+12000+15000+8000 = 86450
+  Average         86450 / 9 = 9605.555... which prints as 9605.6
+  Best day        15000
+  Longest streak  days 6, 7 and 8 are all at or above 10000, so 3.
+                  Days 2 and 3 are also at or above it, but that run is
+                  only 2 long and day 4 breaks it.
+  Biggest jump    day 5 to day 6 is 10050 - 3000 = 7050. That is the largest
+                  increase from one day to the next anywhere in the list.
