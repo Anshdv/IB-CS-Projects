@@ -36,7 +36,11 @@ public class StepChart
       for (int day = 1; day <= days; day++)
       {
          table = table + String.format("%4d", day);
-         if (day % daysPerRow == 0 || day == days)
+         if (day % daysPerRow == 0)
+         {
+            table = table + "\n";
+         }
+         else if (day == days)
          {
             table = table + "\n";
          }

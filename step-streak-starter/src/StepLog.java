@@ -45,11 +45,19 @@ public class StepLog
       {
          currentStreak = 0;
       }
-      longestStreak = Math.max(longestStreak, currentStreak);
 
-      if (count > 0 && steps - previous > biggestJump)
+      if (currentStreak > longestStreak)
       {
-         biggestJump = steps - previous;
+         longestStreak = currentStreak;
+      }
+
+      if (count > 0)
+      {
+         int increase = steps - previous;
+         if (increase > biggestJump)
+         {
+            biggestJump = increase;
+         }
       }
 
       total = total + steps;

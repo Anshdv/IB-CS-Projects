@@ -34,19 +34,20 @@ public class StepStreakApp
          while (steps != -1)
          {
             log.add(steps);
-            System.out.printf("%8d  %s%n", steps, chart.bar(steps, 2000));
-            day++;
+            System.out.printf("%8d  %s\n", steps, chart.bar(steps, 2000));
+            day = day + 1;
             System.out.print("Day " + day + ": ");
             steps = in.nextInt();
          }
 
          System.out.println();
-         System.out.printf("%-16s%d%n", "Days recorded:", log.getCount());
-         System.out.printf("%-16s%d%n", "Total steps:", log.getTotal());
-         System.out.printf("%-16s%.1f%n", "Average:", log.getAverage());
-         System.out.printf("%-16s%d%n", "Best day:", log.getBest());
-         System.out.printf("%-16s%d days at or above %d%n", "Longest streak:", log.getLongestStreak(), log.getGoal());
-         System.out.printf("%-16s%d%n", "Biggest jump:", log.getBiggestJump());
+         System.out.println("Days recorded:  " + log.getCount());
+         System.out.println("Total steps:    " + log.getTotal());
+         System.out.printf("Average:        %.1f\n", log.getAverage());
+         System.out.println("Best day:       " + log.getBest());
+         System.out.println("Longest streak: " + log.getLongestStreak()
+               + " days at or above " + log.getGoal());
+         System.out.println("Biggest jump:   " + log.getBiggestJump());
          System.out.println();
          System.out.print(chart.calendar(log.getCount(), 7));
       }
