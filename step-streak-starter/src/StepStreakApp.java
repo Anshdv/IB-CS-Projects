@@ -1,18 +1,16 @@
 import java.util.Scanner;
 
 /**
-   Reads a daily step goal and a sequence of days ending at -1,
-   then prints each day's bar and the summary of the log.
-   All input and output for this project lives here.
+   Reads days until -1 and prints the bars and the summary
 
    @author Ansh
 */
 public class StepStreakApp
 {
    /**
-      Runs the step-streak program.
+      Runs the step-streak program
 
-      @param args unused command-line arguments
+      @param args command-line arguments, unused
    */
    public static void main(String[] args)
    {
@@ -47,8 +45,7 @@ public class StepStreakApp
          System.out.printf("%-16s%d%n", "Total steps:", log.getTotal());
          System.out.printf("%-16s%.1f%n", "Average:", log.getAverage());
          System.out.printf("%-16s%d%n", "Best day:", log.getBest());
-         System.out.printf("%-16s%d days at or above %d%n",
-               "Longest streak:", log.getLongestStreak(), log.getGoal());
+         System.out.printf("%-16s%d days at or above %d%n", "Longest streak:", log.getLongestStreak(), log.getGoal());
          System.out.printf("%-16s%d%n", "Biggest jump:", log.getBiggestJump());
          System.out.println();
          System.out.print(chart.calendar(log.getCount(), 7));

@@ -2,13 +2,13 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
-   Tests for the StepChart class.
+   Tests for the StepChart class
 
    These tests are part of the specification. Your StepChart must pass every
    one of them, unchanged. Read them before you write any code: they tell you
    exactly what bar and calendar must return, down to the spaces.
 
-   @author Your Name Here
+   @author Ansh
 */
 public class StepChartTest
 {

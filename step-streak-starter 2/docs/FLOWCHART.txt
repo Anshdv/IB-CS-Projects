@@ -1,0 +1,36 @@
+THE FLOWCHART
+=============
+
+You draw one flowchart, for the StepLog.add method. Use Draw.io and export a
+PDF, PNG or JPG into the src folder.
+
+
+WHAT THE SYMBOLS MEAN
+---------------------
+
+  oval        the start or the end
+  rectangle   a step: a calculation, or storing a value
+  diamond     a decision: a yes-or-no question, with exactly TWO arrows
+              leaving it, each one labeled
+
+A diamond with three arrows leaving it is not a decision. If you find yourself
+drawing one, you have two decisions, not one.
+
+
+WHAT YOUR FLOWCHART MUST SHOW
+-----------------------------
+
+  Every decision inside add, in the order they happen.
+  Both branches of every decision, labeled Yes and No.
+  Every path reaching the end. No path may stop in the middle of the diagram.
+
+There are three decisions inside a correct add method. If your flowchart has
+one, you have not finished reading the specification.
+
+
+WHY add AND NOT ONE OF THE OTHERS
+---------------------------------
+
+Because it is the only method in the project where the order of the decisions
+changes the answer. Draw it before you write it, and the method takes ten
+minutes. Write it first and you will be moving lines around for an hour.

@@ -1,6 +1,5 @@
 /**
-   Records a step log one day at a time and keeps only the running
-   results. Days are not stored. This class never reads input or prints.
+   Records days one at a time and keeps only the running results
 
    @author Ansh
 */
@@ -17,9 +16,9 @@ public class StepLog
    private int previous;
 
    /**
-      Starts an empty log for one daily goal.
+      Starts an empty log for one daily goal
 
-      @param goal the daily step target; a day at or above this continues a streak
+      @param goal the daily step target
    */
    public StepLog(int goal)
    {
@@ -27,10 +26,7 @@ public class StepLog
    }
 
    /**
-      Records one day, in the order the days happened.
-      Three decisions, in this order: whether the day is a new best,
-      whether it continues the streak, and whether the rise from the
-      previous day is a new biggest jump.
+      Records one day and updates the running results
 
       @param steps the step count for this day
    */
@@ -63,9 +59,9 @@ public class StepLog
    }
 
    /**
-      Returns the goal this log was constructed with.
+      Returns the daily step goal
 
-      @return the daily step goal
+      @return the goal
    */
    public int getGoal()
    {
@@ -73,9 +69,9 @@ public class StepLog
    }
 
    /**
-      Returns how many days have been added.
+      Returns how many days have been added
 
-      @return the number of days, not counting a sentinel
+      @return the day count
    */
    public int getCount()
    {
@@ -83,9 +79,9 @@ public class StepLog
    }
 
    /**
-      Returns the sum of every day added.
+      Returns the sum of every day added
 
-      @return the running total of steps
+      @return the total steps
    */
    public int getTotal()
    {
@@ -93,10 +89,9 @@ public class StepLog
    }
 
    /**
-      Returns the mean steps per day.
-      The result is 0 when no days have been added.
+      Returns the mean steps per day, or 0 when no days were added
 
-      @return the average steps per day
+      @return the average
    */
    public double getAverage()
    {
@@ -104,10 +99,9 @@ public class StepLog
    }
 
    /**
-      Returns the highest single day.
-      The result is 0 when no days have been added.
+      Returns the highest single day, or 0 when no days were added
 
-      @return the best day so far
+      @return the best day
    */
    public int getBest()
    {
@@ -115,8 +109,7 @@ public class StepLog
    }
 
    /**
-      Returns the length of the longest run of consecutive days
-      at or above the goal.
+      Returns the longest run of days at or above the goal
 
       @return the longest streak
    */
@@ -126,12 +119,10 @@ public class StepLog
    }
 
    /**
-      Returns the largest increase from one day to the next.
-      A drop is not a jump. The result is 0 when fewer than two days
-      have been added, including a log of exactly one day, and it is
-      0 when the steps never increase.
+      Returns the largest increase from one day to the next
+      Returns 0 for one day, and when the steps never increase
 
-      @return the biggest single-day jump
+      @return the biggest jump
    */
    public int getBiggestJump()
    {

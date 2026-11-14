@@ -2,12 +2,27 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
-   Tests for the StepLog class.
+   Tests for the StepLog class
 
    @author Ansh
 */
 public class StepLogTest
 {
+   private StepLog sampleLog()
+   {
+      StepLog log = new StepLog(10000);
+      log.add(7200);
+      log.add(10400);
+      log.add(11000);
+      log.add(9800);
+      log.add(3000);
+      log.add(10050);
+      log.add(12000);
+      log.add(15000);
+      log.add(8000);
+      return log;
+   }
+
    @Test
    public void newLogHasNoDays()
    {
@@ -112,20 +127,5 @@ public class StepLogTest
       log.add(300);
       log.add(500);
       assertEquals(200, log.getBiggestJump());
-   }
-
-   private StepLog sampleLog()
-   {
-      StepLog log = new StepLog(10000);
-      log.add(7200);
-      log.add(10400);
-      log.add(11000);
-      log.add(9800);
-      log.add(3000);
-      log.add(10050);
-      log.add(12000);
-      log.add(15000);
-      log.add(8000);
-      return log;
    }
 }
