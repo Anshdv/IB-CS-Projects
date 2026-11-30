@@ -2,22 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="48b476b0-bf80-4953-981a-bcf189325001" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/../step-streak-starter (1).zip" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/FLOWCHART.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/SAMPLE-RUN.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/StepChart.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/StepLog.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/StepPlan.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/StepStreakApp.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/step-streak-starter 2.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test/StepChartTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test/StepLogTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test/StepPlanTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

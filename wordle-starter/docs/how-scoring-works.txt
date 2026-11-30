@@ -1,0 +1,41 @@
+HOW A GUESS IS SCORED
+
+Every letter of the guess gets one of three clues.
+
+    G   the right letter in the right place
+    Y   that letter is in the answer, but somewhere else
+    .   that letter is not in the answer at all
+
+THE RULE THAT MAKES THIS HARD
+
+Each letter of the ANSWER can only be used once.
+
+If the answer is ABBEY and the guess is BOBBY, the guess has three Bs but
+the answer only has two. One of the guess's Bs is in the right place, so it
+takes a G and uses up one of the answer's Bs. That leaves one B for the rest
+of the guess - so one more B can be Y, and the last one must be a dot.
+
+    answer   A B B E Y
+    guess    B O B B Y
+    clues    Y . G . G
+
+Work out why the fourth clue is a dot and not a Y before you write any code.
+
+GREENS ARE DECIDED FIRST
+
+If the answer is GLASS and the guess is SASSY, the S in position 3 lines up
+exactly, so it is green and it uses up one of the answer's two Ss. Only one S
+is left for the other three letters of the guess.
+
+    answer   G L A S S
+    guess    S A S S Y
+    clues    Y Y . G .
+
+A LETTER CAN BE YELLOW TWICE
+
+If the answer has two of a letter and the guess has two of it in the wrong
+places, both are yellow.
+
+    answer   L E V E L
+    guess    H E L L O
+    clues    .  G Y Y .
