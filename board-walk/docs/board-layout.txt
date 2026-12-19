@@ -1,0 +1,41 @@
+BOARD WALK - THE TWENTY SPACES
+==============================
+
+This is reference material. Transcribing it is not part of the grade, and the
+numbers below are not something you are expected to work out or balance. Copy
+them.
+
+Spaces are numbered 0 to 19. A token on space 19 that rolls a 3 lands on space 2
+and has passed Go.
+
+  #   Kind          Name                    Price  Group    Base rent
+  --  ------------  ----------------------  -----  -------  ---------
+   0  plain         Go                          -  -                -
+   1  property      Mediterranean Ave          60  BROWN            2
+   2  chance        Chance                      -  -                -
+   3  property      Baltic Ave                 60  BROWN            4
+   4  railroad      Reading Railroad          200  RAIL             -
+   5  property      Oriental Ave              100  LTBLUE           6
+   6  utility       Electric Company          150  UTIL             -
+   7  property      Vermont Ave               100  LTBLUE           6
+   8  plain         Jail                        -  -                -
+   9  property      St. Charles Place         140  PINK            10
+  10  railroad      Pennsylvania Railroad     200  RAIL             -
+  11  property      States Ave                140  PINK            10
+  12  plain         Free Parking                -  -                -
+  13  property      Virginia Ave              160  PINK            12
+  14  utility       Water Works               150  UTIL             -
+  15  railroad      B&O Railroad              200  RAIL             -
+  16  go to jail    Go To Jail                  -  -                -
+  17  property      Pacific Ave               300  GREEN           26
+  18  chance        Chance                      -  -                -
+  19  railroad      Short Line                200  RAIL             -
+
+Every railroad costs 200 and is in the group RAIL.
+Every utility costs 150 and is in the group UTIL.
+Go To Jail sends the player to space 8.
+Passing Go is worth 200.
+
+GROUP SIZES, which the doubling rule depends on
+  BROWN   2 spaces      LTBLUE  2 spaces      PINK  3 spaces
+  GREEN   1 space       RAIL    4 spaces      UTIL  2 spaces
